@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Halaman Pembayaran" />
+  <title>Payment By Onyx</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-wrap" id="bgWrap">
+    <video id="bgVideo" class="bg-video" autoplay muted loop playsinline poster="bg.png">
+      <source id="bgVideoSrc" src="bg.mp4" type="video/mp4" />
+    </video>
+    <div class="bg-overlay"></div>
+  </div>
+
+  <main class="page">
+    <div class="container">
+
+      <header class="profile-header">
+        <div class="avatar-wrap">
+          <img id="profileImg" class="avatar" src="" alt="Foto profil" />
+        </div>
+        <h1 id="ownerName" class="name"></h1>
+        <p class="tagline">Pilih metode pembayaran</p>
+      </header>
+
+      <section class="methods-grid" aria-label="Metode pembayaran">
+
+        <article class="method-card" id="cardDana">
+          <div class="method-top">
+            <div class="method-icon dana-icon">D</div>
+            <span class="method-name">Dana</span>
+          </div>
+          <div class="number-row">
+            <span class="number-text" id="danaNum"></span>
+            <button class="copy-btn" data-target="danaNum" aria-label="Salin nomor Dana">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Salin</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="method-card" id="cardOvo">
+          <div class="method-top">
+            <div class="method-icon ovo-icon">O</div>
+            <span class="method-name">OVO</span>
+          </div>
+          <div class="number-row">
+            <span class="number-text" id="ovoNum"></span>
+            <button class="copy-btn" data-target="ovoNum" aria-label="Salin nomor OVO">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Salin</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="method-card" id="cardGopay">
+          <div class="method-top">
+            <div class="method-icon gopay-icon">G</div>
+            <span class="method-name">GoPay</span>
+          </div>
+          <div class="number-row">
+            <span class="number-text" id="gopayNum"></span>
+            <button class="copy-btn" data-target="gopayNum" aria-label="Salin nomor GoPay">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Salin</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="method-card qris-card" id="cardQris">
+          <div class="method-top">
+            <div class="method-icon qris-icon">Q</div>
+            <span class="method-name">QRIS</span>
+          </div>
+          <div class="qris-img-wrap">
+            <img id="qrisImg" class="qris-img" src="" alt="QR Code QRIS" />
+          </div>
+          <p class="qris-hint">Scan dengan e-wallet apapun</p>
+        </article>
+
+      </section>
+    </div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Nomor disalin</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
